@@ -1,0 +1,22 @@
+# Uploaded files (keep folder, ignore contents)
+uploads/*
+!uploads/.gitkeep
+
+# Exported files
+exports/*
+!exports/.gitkeep
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# PHP session files
+/tmp/
+
+# Webshells that students might upload during RCE labs
+*.php.bak
+shell.php
+cmd.php
+webshell.php
